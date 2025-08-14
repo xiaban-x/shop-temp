@@ -1,0 +1,34 @@
+[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+    outline: 0;
+    background-color: transparent;
+    width: 258px;
+  }
+
+  /* 定义range控件轨道的样式 */
+  [type="range"]::-webkit-slider-runnable-track {
+    height: 4px;
+    background: #e2e2e2;
+  }
+
+  /* 定义range控件容器的样式 */
+  [type="range" i]::-webkit-slider-container {
+    height: 20px;
+    overflow: hidden;
+  }
+
+  /* 定义range控件拇指的样式 */
+  [type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #ff5101;
+    border: 1px solid transparent;
+    margin-top: -8px;
+    /* 使用border-image属性给拇指添加渐变边框 */
+    border-image: linear-gradient(#ff5101, #ff5101) 0 fill / 8 20 8 0 / 0px 0px 0 2000px;
+  }

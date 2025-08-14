@@ -1,0 +1,8 @@
+{
+    "nuxt.isNuxtApp": false,
+    "translation.provider": "youdao",
+    "translation.youdao.appId": "0dd2389513d1120e",
+    "translation.youdao.appKey": "OPEvBbk2achtHdMD4fnmFsmN2HrIfYfL",
+    "vscodeGoogleTranslate.preferredLanguage": "English",
+    "typescript.tsdk": "node_modules\\typescript\\lib"
+}
